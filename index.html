@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>🗺️ ESCUELA N 463 PADRE JESUS OLMEDO</title>
+    <title>🗺️ ESCUELA N 86 HIPOLITO YRIGOYEN</title>
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
     <link rel="stylesheet" href="https://unpkg.com/leaflet-control-geocoder/dist/Control.Geocoder.css" />
     <style>
@@ -44,7 +44,7 @@
 <body>	
     <!-- mi HTML EXACTO (sin cambios) -->
     <header>
-        <h1>🗺️ ESCUELA N 463 PADRE JESUS OLMEDO</h1>
+        <h1>🗺️ ESCUELA N 86 HIPOLITO YRIGOYEN</h1>
         <p>LA QUIACA, Jujuy</p>
     </header>
    
@@ -52,19 +52,19 @@
         <div id="sidebar">
             <h3>📍 DATOS COMPLETOS</h3>
             <ul>
-                <li><strong>CUE:</strong> 380083900</li>
-                <li><strong>📍 Coordenadas:</strong>-22.11682, -65.585</li>
-                <li><strong>📞 Teléfono:</strong> 00</li>
+                <li><strong>CUE:</strong> 380035700</li>
+                <li><strong>📍 Coordenadas:</strong>-22.10517, -65.5924</li>
+                <li><strong>📞 Teléfono:</strong> 3885422352</li>
                 <li><strong>✉️ Email:</strong> <a href="mailto:------ ">------</a></li>
-                <li><strong>📍 Dirección:</strong>AV. LEON GIECO, -----</li>
-                <li><strong>🏘️ Barrio:</strong> LOS PINOS</li>
+                <li><strong>📍 Dirección:</strong>CATAMARCA, 0-----</li>
+                <li><strong>🏘️ Barrio:</strong> ------</li>
                 <li><strong>Ⓛ Localidad:</strong> LA QUIACA</li>
                 <li><strong>Ⓓ Departamento:</strong> YAVI</li>
                 <li><strong>🌍 Región Educativa:</strong> 1</li>
                 <li><strong>Ⓐ Ámbito:</strong> Urbano</li>
                 <li><strong>Ⓢ Sector:</strong> Estatal</li>
-                <li><strong>⏰ Jornada:</strong> Completa</li>
-                <li><strong>📚 Modalidad - Nivel:</strong> Común - Primaria </li>
+                <li><strong>⏰ Jornada:</strong> Simple</li>
+                <li><strong>📚 Modalidad - Nivel:</strong> Común - Primaria</li>
                 <li><strong>⭕ Radio de influencia:</strong> 500m (círculo rojo)</li>
             </ul>
            
@@ -76,7 +76,7 @@
             </div>
            
             <h2>🎛️ Controles</h2>
-            <button onclick="map.setView([-22.11682,-65.585], 17)">📍 Centrar Colegio</button>
+            <button onclick="map.setView([-22.10517,-65.5924], 17)">📍 Centrar Colegio</button>
             <button onclick="map.locate({setView: true, maxZoom: 17})">📱 Mi Ubicación</button>
              
 
@@ -106,17 +106,17 @@
             'terrain': L.tileLayer('https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png', {maxZoom: 18})
         };
        
-        map = L.map('map', {layers: [baseMaps.osm], center: [-22.11682,-65.585], zoom: 17});  
+        map = L.map('map', {layers: [baseMaps.osm], center: [-22.10517,-65.5924], zoom: 17});  
         currentBaseLayer = baseMaps.osm;
        
         // Marcador escuela ✅
-        L.marker([-22.11682,-65.585]).addTo(map).bindPopup(`
+        L.marker([-22.10517,-65.5924]).addTo(map).bindPopup(`
             <div style="text-align:center; min-width:280px; font-family:Arial;">
-                <h3 style="color:#2c3e50;">🏫 ESCUELA N 463 PADRE JESUS OLMEDO</h3>
-                <p><strong>CUE:</strong> 380083900 | <strong>📞:</strong> 380083900  - 00</p>
-                <p><strong>📍:</strong> AV. LEON GIECO 0, LOS PINOS, LA QUIACA</p>
+                <h3 style="color:#2c3e50;">🏫 ESCUELA N 86 HIPOLITO YRIGOYEN</h3>
+                <p><strong>CUE:</strong> 380035700 | <strong>📞:</strong> 422352</p>
+                <p><strong>📍:</strong> LA QUIACA</p>
                 <p><strong>✉️:</strong> <a href="mailto:------ ">------</a></p>
-                <button onclick="window.open('https://google.com/maps?q=-22.11682,-65.585')" 
+                <button onclick="window.open('https://google.com/maps?q=-22.10517,-65.5924')" 
                         style="background:#AD2203;color:white;border:none;padding:10px 20px;border-radius:6px;cursor:pointer;width:100%;margin-top:10px;">
                     🚗 Ver en Google Maps
                 </button>
@@ -124,7 +124,7 @@
         `);
 
         // Círculo 500m ✅
-        L.circle([-22.11682,-65.585], {
+        L.circle([-22.10517,-65.5924], {
             color: '#3498db', fillColor: '#F52749', fillOpacity: 0.3, radius: 500
         }).addTo(map);
 
@@ -145,7 +145,7 @@
             L.marker(e.latlng).addTo(map).bindPopup(
                 `✅ ¡Estás aquí!<br>
                 📍 ${e.latlng.lat.toFixed(6)}, ${e.latlng.lng.toFixed(6)}<br>
-                📏 ${Math.round(map.distance(e.latlng, [-22.11682,-65.585]))} m del colegio`
+                📏 ${Math.round(map.distance(e.latlng, [-22.10517,-65.5924]))} m del colegio`
             ).openPopup();
         });
         map.on('locationerror', () => alert('❌ GPS bloqueado. Activa ubicación.'));
